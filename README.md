@@ -1,3 +1,7 @@
+sbbahaha
+amananana
+amanakakks
+amamaksns
 # 🚀 Minor Programming Project Collection
 
 ## 📌 About This Repository
