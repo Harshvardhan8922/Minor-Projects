@@ -1,7 +1,3 @@
-sbbsbana
-amamsmmama
-smsnsnsnns
-smsmsmms
 # 🚀 Minor Programming Project Collection
 
 ## 📌 About This Repository
