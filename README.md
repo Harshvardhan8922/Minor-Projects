@@ -1,7 +1,3 @@
-nNanana
-amamamama
-mamammama
-maammamama
 # 🚀 Minor Programming Project Collection
 
 ## 📌 About This Repository
